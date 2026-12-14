@@ -4,7 +4,7 @@
 $host = 'localhost';
 $db = 'suarakampus';
 $dbUser = 'root';
-$dbPass = 'Mysqlpjoni14-';
+$dbPass = 'di isi sesuai password mysql masing masing';
 
 try {
     $pdo = new PDO("mysql:host=$host;dbname=$db;charset=utf8mb4", $dbUser, $dbPass, [
