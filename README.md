@@ -2,11 +2,11 @@
 Aplikasi web untuk mengirim pengaduan kampus dengan bukti foto, memantau statusnya, dan menanggapinya (admin). Dibuat dengan HTML5 semantik, CSS3 native (tanpa framework), PHP native (PDO), dan MySQL.
 
 ## Instalasi (XAMPP / Laragon, PHP 8.0+)
-1. Salin folder proyek `2511102441196_Joni_SistemPengaduanMahasiswa` ke `htdocs` (XAMPP) atau `www` (Laragon).
+1. Salin folder proyek `kalian` ke `htdocs` (XAMPP) atau `www` (Laragon).
 2. Jalankan Apache dan MySQL.
 3. Buka phpMyAdmin, menu **Import**, pilih `database.sql` (database `suarakampus` dibuat otomatis).
 4. Konfigurasi database di `config/koneksi.php` memakai standar localhost: host `localhost`, database `suarakampus`, user `root`, password kosong. Ubah hanya jika MySQL Anda berbeda.
-5. Buka `http://localhost/2511102441196_Joni_SistemPengaduanMahasiswa/`.
+5. Buka `http://localhost/kalian`.
 
 ## Akun demo
 | Peran | NIM / Email | Kata sandi |
